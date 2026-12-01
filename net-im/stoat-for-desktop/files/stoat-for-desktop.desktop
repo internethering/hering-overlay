@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Stoat
+Comment=All-in-one voice and text chat
+Icon=stoat-for-desktop
+Categories=Network;InstantMessaging;
+Exec=/opt/Stoat-linux-x64/stoat-desktop
+TryExec=/opt/Stoat-linux-x64/stoat-desktop

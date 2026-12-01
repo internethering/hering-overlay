@@ -1,0 +1,11 @@
+DEFINED_PHASES=compile install unpack
+DESCRIPTION=Stoat for Desktop
+EAPI=8
+HOMEPAGE=https://stoat.chat
+INHERIT=desktop
+KEYWORDS=~amd64
+LICENSE=AGPL-3.0
+SLOT=0
+SRC_URI=https://github.com/stoatchat/for-desktop/archive/refs/tags/v1.6.0.tar.gz -> stoat-for-desktop-1.6.0.tar.gz https://dl.internethering.de/stoat-for-desktop-node_modules-1.6.0.tar.gz https://dl.internethering.de/stoat-for-desktop-assets-1.6.0.tar.gz https://dl.internethering.de/stoat-for-desktop-tools-1.6.0.tar.gz https://github.com/electron/electron/releases/download/v44.6.0/electron-v44.6.0-linux-x64.zip
+_eclasses_=desktop	e447b5f77146d69797e9f03ff177f3f1
+_md5_=393164f1b2138cd9cce3bfec29054666
