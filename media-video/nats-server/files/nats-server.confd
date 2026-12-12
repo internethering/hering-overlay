@@ -1,0 +1,18 @@
+# /etc/conf.d/nats-server
+
+# Konfigurationsdatei
+#NATS_CONFIG="/etc/nats/nats-server.conf"
+
+# Logdatei
+#NATS_LOG="/var/log/nats/nats-server.log"
+
+# Benutzer/Gruppe
+#NATS_USER="nats"
+#NATS_GROUP="nats"
+
+# Zusätzliche Kommandozeilenoptionen, z. B. "-js -sd /var/lib/nats"
+#NATS_OPTS=""
+
+# Stop-Verhalten: SIGUSR2 (Lame Duck Mode), danach SIGTERM/SIGKILL.
+# Der erste Timeout sollte >= lame_duck_duration (Standard 2 min) sein.
+#NATS_STOP_RETRY="SIGUSR2/150/SIGTERM/10/SIGKILL/5"

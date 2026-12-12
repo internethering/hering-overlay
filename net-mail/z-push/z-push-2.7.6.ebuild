@@ -10,10 +10,10 @@ S="${WORKDIR}/Z-Push-${PV}/src"
 
 LICENSE="GPL-3"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="amd64 x86"
 IUSE="memcached ldap imap carddav caldav mysql postgres sqlite"
 
-RDEPEND="dev-lang/php[cli,soap,posix]
+RDEPEND="<dev-lang/php-8.4[cli,soap,posix]
 	memcached? ( dev-php/pecl-memcached )
 	!memcached? ( dev-lang/php[pcntl,sysvipc] )
 	ldap? ( dev-lang/php[ldap] )
